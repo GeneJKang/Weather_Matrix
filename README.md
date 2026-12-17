@@ -75,6 +75,12 @@ sudo ~/matrix-env/bin/python ~/lab-display/lab_display.py --art-test rain
 
 In art test mode, the bottom line shows the icon's name and the line in `lab_art.py` where it starts. Any letter that isn't in the palette is drawn in magenta.
 
+## Demo
+
+Here is the hardware running with the code:
+
+<img width="854" height="480" alt="8mb video-OTC-wR4D551C-ezgif com-target-size-compressor" src="https://github.com/user-attachments/assets/e85a2255-1116-4a86-9d02-f428107bd2b5" />
+
 # Credits
 + Panel driver and fonts: [rpi-rgb-led-matrix](https://github.com/hzeller/rpi-rgb-led-matrix) by Henner Zeller
 + Weather data: [wttr.in](https://github.com/chubin/wttr.in)

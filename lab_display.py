@@ -300,7 +300,7 @@ def run_art_test(matrix, fonts, sprite_lines, only_icon):
 # Newest weather data from the background thread and is stored as (weather, time_downloaded)
 # This is to prevent the clock from stalling if the program is unable to download weather data
 # Until the first download succeeds it will display NO DATA (None, 0.0) until a download works on startup
-latest_weater = (None, 0.0)
+latest_weather = (None, 0.0)
 
 
 def weather_worker():
